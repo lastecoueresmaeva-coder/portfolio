@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maëva Lastécouères · Designer graphique &amp; directrice artistique à Toulouse</title>
+<meta name="description" content="Designer graphique (graphiste) et directrice artistique à Toulouse : identités visuelles, print, décors grand format, illustration, marketing et prépresse.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Maëva Lastécouères · Designer graphique &amp; directrice artistique à Toulouse">
+<meta property="og:description" content="Identités visuelles, print, décors grand format, illustration, marketing et prépresse : de la stratégie à l'impression.">
+<link rel="canonical" href="https://maeva-lastecoueres.com/">
+<meta property="og:url" content="https://maeva-lastecoueres.com/">
+<meta property="og:site_name" content="Maëva Lastécouères">
+<meta property="og:image" content="https://maeva-lastecoueres.com/img/og-portfolio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Maëva Lastécouères", "jobTitle": "Designer graphique et directrice artistique", "address": {"@type": "PostalAddress", "addressLocality": "Toulouse", "addressCountry": "FR"}, "url": "https://maeva-lastecoueres.com/", "email": "mailto:maeva.lastecoueres@etik.com", "telephone": "+33633181332", "knowsAbout": ["Design graphique", "Direction artistique", "Identité visuelle", "Charte graphique", "Print", "Décor grand format", "Illustration", "Retouche photo", "Marketing", "Prépresse", "Esko"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+<style>
+:root{
+  /* Même charte que le CV : aplats néo-brut, contours noirs, ombres dures ; grille de carreaux géométriques façon années 90 */
+  --paper:#FAFAF5;
+  --ink:#111111;
+  --pop:#D4F34A;
+  --lilac:#C9B8FF;
+  --orange:#FF8A4C;
+  --blue:#3355FF;
+  --soft:#4A4A44;
+  --display:'Bricolage Grotesque','Arial Black',Impact,sans-serif;
+  --body:'Space Grotesk','Helvetica Neue',Arial,sans-serif;
+  --line:2px solid var(--ink);
+  --shadow:5px 5px 0 var(--ink);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:.95;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border:var(--line);border-radius:999px;background:#fff;font-size:14px;font-weight:700;line-height:18px;box-shadow:3px 3px 0 var(--ink)}
+.chip{display:inline-block;padding:2px 9px;border:1.5px solid var(--ink);border-radius:999px;font-size:13px;font-weight:500;line-height:18px;background:#fff;color:var(--ink)}
+.label{display:inline-block;padding:3px 10px;background:var(--ink);color:var(--paper);border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
+
+/* En-tête */
+.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+.mark{font-family:var(--display);font-weight:800;font-size:22px;text-decoration:none;letter-spacing:-.02em}
+.mark span{background:var(--pop);padding:0 6px;border:var(--line);margin-left:4px}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{padding:6px 12px;border:var(--line);border-radius:999px;text-decoration:none;font-weight:700;font-size:14px;background:#fff;transition:transform .15s,box-shadow .15s}
+.top nav a:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
+
+/* Accueil */
+.hero{border-bottom:var(--line)}
+.hero .wrap{display:flex;flex-direction:column;gap:44px;padding-top:56px;padding-bottom:64px}
+.hero-row{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px 48px;margin-top:26px}
+.hero h1{font-size:clamp(44px,8vw,112px);line-height:1.02;letter-spacing:-.035em}
+@media (min-width:760px){.hero h1{white-space:nowrap}}
+.hero h1 em{display:inline-block;font-style:normal;background:var(--pop);padding:.02em .12em .04em;line-height:.9}
+.hero .pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.hero .lede{font-size:21px;line-height:1.45;max-width:52ch;margin:0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border:var(--line);background:var(--ink);color:var(--paper);font-weight:700;font-size:16px;text-decoration:none;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;cursor:pointer;font-family:var(--body)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.btn.alt{background:#fff;color:var(--ink)}
+
+.tiles{position:relative;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(2,1fr);aspect-ratio:6;border:var(--line);background:var(--ink);gap:2px;box-shadow:8px 8px 0 var(--ink)}
+.t.p1{grid-area:1/1}.t.p2{grid-area:1/2/2/4}.t.p3{grid-area:1/4}.t.p4{grid-area:1/5/3/6}.t.p5{grid-area:1/6/2/8}.t.p6{grid-area:1/8}.t.p7{grid-area:1/9}.t.p8{grid-area:1/10/2/12}.t.p9{grid-area:1/12/3/13}
+.t.p10{grid-area:2/1}.t.p11{grid-area:2/2/3/4}.t.p12{grid-area:2/4}.t.p13{grid-area:2/6}.t.p14{grid-area:2/7/3/9}.t.p15{grid-area:2/9}.t.p16{grid-area:2/10}.t.p17{grid-area:2/11}
+.t{position:relative;overflow:hidden;background:var(--paper)}
+.t.half{background:var(--pop) radial-gradient(circle at 50% 100%,var(--ink) 0 49.5%,transparent 50%)}
+.t.stripes{background:repeating-linear-gradient(-45deg,var(--lilac) 0 14px,var(--paper) 14px 28px)}
+.t.quarter{background:var(--orange) radial-gradient(circle at 0 0,var(--paper) 0 69%,transparent 69.6%)}
+.t.dots{background:var(--blue) radial-gradient(circle,var(--paper) 0 28%,transparent 30%) 0 0/22px 22px}
+.t.ring{background:var(--paper) radial-gradient(circle,var(--orange) 0 22%,var(--paper) 22.5% 36%,var(--ink) 36.5% 44%,transparent 44.5%)}
+.t.check{background:conic-gradient(var(--ink) 25%,var(--pop) 0 50%,var(--ink) 0 75%,var(--pop) 0) 0 0/50% 50%}
+.t.moon{background:var(--lilac) radial-gradient(circle at 70% 50%,var(--blue) 0 34%,transparent 34.5%)}
+.t.tri{background:var(--ink)}
+.t.tri::before{content:"";position:absolute;inset:14%;background:var(--pop);clip-path:polygon(0 100%,50% 0,100% 100%)}
+.t.waves{background:var(--paper) repeating-radial-gradient(circle at 0 100%,var(--blue) 0 10px,var(--paper) 10px 20px)}
+.t.block{background:var(--orange)}
+.t.solid{background:var(--pop)}
+.sticker{position:absolute;right:-18px;bottom:-22px;width:118px;height:118px;border:var(--line);border-radius:50%;background:var(--orange);box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-12deg);text-align:center;z-index:2}
+.sticker b{font-family:var(--display);font-size:32px;line-height:1}
+.sticker small{font-size:13px;font-weight:700}
+
+/* Sections */
+section{scroll-margin-top:72px}
+.sec{padding:72px 0;border-bottom:var(--line)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 32px;margin-bottom:32px}
+.sec-head h2{font-size:clamp(40px,6vw,72px)}
+.sec-head p{max-width:46ch;color:var(--soft)}
+
+/* Filtres + grille */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{font-family:var(--body);font-size:15px;font-weight:700;padding:8px 16px;border:var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.filters button:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:28px}
+.card{display:flex;flex-direction:column;border:var(--line);background:#fff;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.card .cover{aspect-ratio:4/3;overflow:hidden;border-bottom:var(--line);background:var(--ink)}
+.card .cover img{width:100%;height:100%;object-fit:cover}
+.card .body{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
+.card h3{font-size:28px}
+.card .kicker{font-size:14px;color:var(--soft);font-weight:500}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.card[hidden]{display:none}
+.count{font-size:15px;color:var(--soft);margin:-12px 0 20px}
+
+/* Fiche projet */
+dialog{width:min(1120px,calc(100% - 24px));max-height:calc(100% - 24px);padding:0;border:var(--line);background:var(--paper);color:var(--ink);box-shadow:10px 10px 0 var(--ink)}
+dialog::backdrop{background:rgba(17,17,17,.55)}
+.dlg-bar{position:sticky;top:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;background:var(--paper);border-bottom:var(--line)}
+.dlg-bar .nav{display:flex;gap:8px;flex-wrap:wrap}
+.dlg-bar button{font-family:var(--body);font-weight:700;font-size:14px;padding:7px 14px;border:var(--line);border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.dlg-bar button.close{background:var(--ink);color:var(--paper)}
+.dlg-head{padding:34px 34px 26px;border-bottom:var(--line)}
+.dlg-head h2{font-size:clamp(40px,6vw,76px)}
+.dlg-head .kicker{font-weight:700;margin-bottom:12px}
+.dlg-cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;margin-top:22px}
+.dlg-cols .text{display:flex;flex-direction:column;gap:12px;max-width:62ch}
+.dlg-cols .text a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.dlg-cols .role{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.dlg-cols .role div{display:flex;flex-wrap:wrap;gap:6px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;padding:30px 34px 40px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:8px}
+.gallery figure.wide{grid-column:1/-1}
+.gallery figure.mid img{max-width:min(100%,620px)}
+.gallery img{width:100%;border:var(--line);background:#fff}
+.row{display:flex;gap:12px;align-items:flex-start}
+.row>div{min-width:0}
+.gsec{grid-column:1/-1;font-size:clamp(28px,4vw,40px);padding-top:22px;border-top:var(--line)}
+.gsec:first-child{padding-top:0;border-top:0}
+.gsub{grid-column:1/-1;margin:8px 0 0;font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.01em}
+.gallery figcaption{font-size:14px;color:var(--soft)}
+.ba{position:relative;border:var(--line);background:#fff;--p:50%;touch-action:pan-y;cursor:ew-resize;user-select:none}
+.gallery .ba img{display:block;border:0;pointer-events:none}
+.ba-av{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba-av img{height:100%;object-fit:cover}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--p);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px var(--ink);pointer-events:none}
+.ba-line::after{content:'\2194';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:40px;height:40px;border-radius:50%;background:#fff;border:var(--line);display:grid;place-items:center;font-weight:800;font-size:18px;color:var(--ink)}
+.ba-tag{position:absolute;top:10px;padding:3px 10px;border:var(--line);border-radius:99px;background:#fff;color:var(--ink);font-size:12px;font-weight:800;pointer-events:none}
+.ba-tag.l{left:10px}.ba-tag.r{right:10px}
+.ba input{position:absolute;left:0;bottom:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.ba:has(input:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
+
+/* Fabrication */
+.fab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.box{border:var(--line);background:#fff;box-shadow:var(--shadow);padding:24px;display:flex;flex-direction:column;gap:12px}
+.box h3{font-size:30px}
+.box .big{font-family:var(--display);font-weight:800;font-size:clamp(52px,7vw,88px);line-height:.9;letter-spacing:-.03em}
+.box.a{grid-column:span 7;background:var(--pop)}
+.box.b{grid-column:span 5;background:var(--lilac)}
+.box.c{grid-column:span 5}
+.box.d{grid-column:1/-1;background:var(--blue);color:#fff}
+.box.d .chip{color:var(--ink)}
+.box .label{align-self:flex-start}
+.box .chips{display:flex;flex-wrap:wrap;gap:6px}
+.box img{border:var(--line)}
+.outs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:4px}
+.outs span{display:flex;align-items:center;justify-content:center;min-height:84px;border:2px solid #fff;font-family:var(--display);font-weight:800;font-size:24px;text-align:center;padding:8px}
+
+/* À propos */
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px}
+.about .text{display:flex;flex-direction:column;gap:16px;font-size:19px;max-width:58ch}
+.timeline{list-style:none;margin:0;padding:0;border:var(--line);background:#fff;box-shadow:var(--shadow)}
+.timeline li{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:12px 16px;border-bottom:1.5px solid var(--ink)}
+.timeline li:last-child{border-bottom:0}
+.timeline .y{font-weight:700;font-variant-numeric:tabular-nums}
+.timeline .r{font-size:14px;color:var(--soft)}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+
+/* Contact */
+.contact{background:var(--pop);border-bottom:var(--line)}
+.contact-lede{margin:16px 0 0;font-size:19px;max-width:36ch}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:72px;padding-bottom:72px}
+.contact h2{font-size:clamp(46px,7vw,96px)}
+.lines{display:flex;flex-direction:column;gap:14px}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;border:var(--line);background:#fff;padding:14px 18px;box-shadow:var(--shadow)}
+.line .k{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;min-width:80px}
+.line a,.line .v{font-size:19px;font-weight:700;word-break:break-all}
+.copy{margin-left:auto;font-family:var(--body);font-size:13px;font-weight:700;padding:5px 12px;border:var(--line);border-radius:999px;background:var(--paper);cursor:pointer}
+footer{padding:28px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+@media (max-width:900px){
+  .hero .wrap,.about,.contact .wrap,.dlg-cols{grid-template-columns:1fr}
+  .box.a,.box.b,.box.c,.box.d{grid-column:1/-1}
+}
+@media (max-width:560px){
+  .top{position:static}
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .sec{padding:52px 0}
+  .gallery{grid-template-columns:1fr;padding:22px 18px 30px}
+  .dlg-head{padding:24px 18px 20px}
+  .timeline li{grid-template-columns:1fr;gap:2px}
+  .sticker{width:96px;height:96px;right:-8px;bottom:-18px}
+  .sticker b{font-size:26px}
+  .outs{grid-template-columns:1fr}
+  .tiles{grid-template-columns:repeat(6,1fr);aspect-ratio:3}
+  .t.p5,.t.p6,.t.p7,.t.p8,.t.p13,.t.p14,.t.p15,.t.p16,.t.p17{display:none}
+  .t.p9{grid-area:1/6/3/7}.t.p13{grid-area:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="#accueil">Maëva<span>L.</span></a>
+    <nav aria-label="Sections">
+      <a href="#projets">Projets</a>
+      <a href="#carnet">Carnet</a>
+      <a href="#fabrication">Fabrication</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <div class="wrap">
+    <div>
+      <div class="pills">
+        <span class="pill" style="background:var(--lilac)">Designer graphique &amp; directrice artistique</span>
+        <span class="pill">Toulouse</span>
+      </div>
+      <h1><em>Maëva</em> Lastécouères</h1>
+      <div class="hero-row">
+        <p class="lede">De la stratégie à l'impression&nbsp;: identités visuelles, supports marketing, décors et illustration. Je pense et conçois chaque fichier selon sa sortie&nbsp;: impression, marquage, écran ou web.</p>
+        <div class="cta">
+          <a class="btn" href="#projets">Voir les projets</a>
+          <a class="btn alt" href="#contact">Me contacter</a>
+        </div>
+      </div>
+    </div>
+    <div class="tiles" aria-hidden="true">
+      <div class="t p1 half"></div>
+      <div class="t p2 stripes"></div>
+      <div class="t p3 ring"></div>
+      <div class="t p4 dots"></div>
+      <div class="t p5 moon"></div>
+      <div class="t p6 check"></div>
+      <div class="t p7 tri"></div>
+      <div class="t p8 waves"></div>
+      <div class="t p9 moon"></div>
+      <div class="t p10 solid"></div>
+      <div class="t p11 waves"></div>
+      <div class="t p12 block"></div>
+      <div class="t p13 tri"></div>
+      <div class="t p14 stripes"></div>
+      <div class="t p15 half"></div>
+      <div class="t p16 ring"></div>
+      <div class="t p17 check"></div>
+      <div class="sticker"><b>13 ans</b><small>de métier</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="projets">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Projets</h2>
+      <p>Identités visuelles, print, décors grand format et marketing&nbsp;: des logos aux murs entiers, en passant par le papier. Cliquez sur un projet pour voir la fiche complète.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filtrer les projets">
+      <button type="button" data-f="all" aria-pressed="true">Tout</button>
+      <button type="button" data-f="identite" aria-pressed="false">Identité visuelle</button>
+      <button type="button" data-f="print" aria-pressed="false">Print &amp; édition</button>
+      <button type="button" data-f="decor" aria-pressed="false">Décor &amp; illustration</button>
+      <button type="button" data-f="signaletique" aria-pressed="false">Signalétique</button>
+      <button type="button" data-f="retouche" aria-pressed="false">Retouche photo</button>
+      <button type="button" data-f="marketing" aria-pressed="false">Marketing</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid">
+  <a class="card" href="/projets/rush/" data-tags="decor signaletique">
+    <div class="cover"><img src="/img/rush-salle.jpg" width="1800" height="1012" alt="Rush Action Game : Décors de salles · illustration grand format" loading="lazy" style="object-position:40% 50%"></div>
+    <div class="body">
+      <h3>Rush Action Game</h3>
+      <p class="kicker">Décors de salles · illustration grand format</p>
+      <div class="tags"><span class="chip" style="background:var(--orange)">Décor & illustration</span><span class="chip" style="background:#fff">Signalétique</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/kotci/" data-tags="identite">
+    <div class="cover"><img src="/img/kotci-sacs.jpg" width="1800" height="1200" alt="KOTCI : Identité visuelle · streetwear" loading="lazy" ></div>
+    <div class="body">
+      <h3>KOTCI</h3>
+      <p class="kicker">Identité visuelle · streetwear</p>
+      <div class="tags"><span class="chip" style="background:var(--lilac)">Identité visuelle</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/opus-34/" data-tags="print">
+    <div class="cover"><img src="/img/opus-mockup.jpg" width="1600" height="1276" alt="Opus 34 : Menus &amp; dépliant · cuisine et bar" loading="lazy" style="object-position:50% 50%"></div>
+    <div class="body">
+      <h3>Opus 34</h3>
+      <p class="kicker">Menus &amp; dépliant · cuisine et bar</p>
+      <div class="tags"><span class="chip" style="background:var(--pop)">Print & édition</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/spm/" data-tags="identite">
+    <div class="cover"><img src="/img/spm-stickers.jpg" width="1800" height="1800" alt="SPM : Identité visuelle · sport &amp; psychologie" loading="lazy" ></div>
+    <div class="body">
+      <h3>SPM</h3>
+      <p class="kicker">Identité visuelle · sport &amp; psychologie</p>
+      <div class="tags"><span class="chip" style="background:var(--lilac)">Identité visuelle</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/berg/" data-tags="identite print signaletique marketing">
+    <div class="cover"><img src="/img/berg-carte-qualite.jpg" width="1100" height="733" alt="Berg Imprimerie : Charte, communication &amp; marketing · imprimerie" loading="lazy" ></div>
+    <div class="body">
+      <h3>Berg Imprimerie</h3>
+      <p class="kicker">Charte, communication &amp; marketing · imprimerie</p>
+      <div class="tags"><span class="chip" style="background:var(--lilac)">Identité visuelle</span><span class="chip" style="background:var(--pop)">Print & édition</span><span class="chip" style="background:#fff">Signalétique</span><span class="chip" style="background:#fff">Marketing</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/hotel-du-louvre/" data-tags="marketing">
+    <div class="cover"><img src="/img/hdl-packages.jpg" width="1600" height="1132" alt="Hôtel du Louvre : Plan marketing · cas pratique de formation" loading="lazy" style="object-position:50% 60%"></div>
+    <div class="body">
+      <h3>Hôtel du Louvre</h3>
+      <p class="kicker">Plan marketing · cas pratique de formation</p>
+      <div class="tags"><span class="chip" style="background:#fff">Marketing</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/chez-gaby/" data-tags="identite signaletique">
+    <div class="cover"><img src="/img/gaby-cartes.jpg" width="1800" height="1227" alt="Chez Gaby : Identité visuelle · restaurant" loading="lazy" ></div>
+    <div class="body">
+      <h3>Chez Gaby</h3>
+      <p class="kicker">Identité visuelle · restaurant</p>
+      <div class="tags"><span class="chip" style="background:var(--lilac)">Identité visuelle</span><span class="chip" style="background:#fff">Signalétique</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/maison-astucieuse/" data-tags="identite">
+    <div class="cover"><img src="/img/ma-vitrine.jpg" width="1800" height="1286" alt="Maison Astucieuse : Identité visuelle · architecture d'intérieur" loading="lazy" ></div>
+    <div class="body">
+      <h3>Maison Astucieuse</h3>
+      <p class="kicker">Identité visuelle · architecture d'intérieur</p>
+      <div class="tags"><span class="chip" style="background:var(--lilac)">Identité visuelle</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/carterie/" data-tags="print">
+    <div class="cover"><img src="/img/carte-avocat.jpg" width="1024" height="729" alt="Carterie &amp; faire-part : Print · papier &amp; finitions" loading="lazy" ></div>
+    <div class="body">
+      <h3>Carterie &amp; faire-part</h3>
+      <p class="kicker">Print · papier &amp; finitions</p>
+      <div class="tags"><span class="chip" style="background:var(--pop)">Print & édition</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/ricard/" data-tags="decor">
+    <div class="cover"><img src="/img/ricard-pose.jpg" width="1600" height="962" alt="Ricard : Décor grand format · histoire de marque" loading="lazy" style="object-position:40% 70%"></div>
+    <div class="body">
+      <h3>Ricard</h3>
+      <p class="kicker">Décor grand format · histoire de marque</p>
+      <div class="tags"><span class="chip" style="background:var(--orange)">Décor & illustration</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/locadillos/" data-tags="identite signaletique">
+    <div class="cover"><img src="/img/locadillos-vitrine.jpg" width="767" height="568" alt="Locadillos : Refonte de logo &amp; branding · comptoir gourmet" loading="lazy" ></div>
+    <div class="body">
+      <h3>Locadillos</h3>
+      <p class="kicker">Refonte de logo &amp; branding · comptoir gourmet</p>
+      <div class="tags"><span class="chip" style="background:var(--lilac)">Identité visuelle</span><span class="chip" style="background:#fff">Signalétique</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/sister/" data-tags="identite">
+    <div class="cover"><img src="/img/sister-floral.jpg" width="1772" height="1772" alt="Sister : Projet personnel · identité de marque" loading="lazy" ></div>
+    <div class="body">
+      <h3>Sister</h3>
+      <p class="kicker">Projet personnel · identité de marque</p>
+      <div class="tags"><span class="chip" style="background:var(--lilac)">Identité visuelle</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/bijoux-cn/" data-tags="retouche">
+    <div class="cover"><img src="/img/jonc-or-apres.jpg" width="1600" height="1600" alt="Bijoux CN : Retouche photo · bijouterie" loading="lazy" style="object-position:50% 0%"></div>
+    <div class="body">
+      <h3>Bijoux CN</h3>
+      <p class="kicker">Retouche photo · bijouterie</p>
+      <div class="tags"><span class="chip" style="background:#fff">Retouche photo</span></div>
+    </div>
+  </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="carnet">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Carnet</h2>
+      <p>Illustration et dessins personnels&nbsp;: au point, au stylo, au feutre ou sur tablette. Cliquez sur une série pour l'ouvrir.</p>
+    </div>
+    <div class="grid" id="grid-carnet">
+  <a class="card" href="/projets/lignes-de-fuite/" data-tags="">
+    <div class="cover"><img src="/img/lf-eglise.jpg" width="1600" height="1066" alt="Lignes de fuite : Architecture &amp; paysages" loading="lazy" style="object-position:50% 45%"></div>
+    <div class="body">
+      <h3>Lignes de fuite</h3>
+      <p class="kicker">Architecture &amp; paysages</p>
+      <div class="tags"><span class="chip">Procreate</span><span class="chip">Mise en situation sur Photoshop</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/clair-obscur/" data-tags="">
+    <div class="cover"><img src="/img/co-14.jpg" width="1600" height="1600" alt="Clair-obscur : Portraits &amp; silhouettes" loading="lazy" ></div>
+    <div class="body">
+      <h3>Clair-obscur</h3>
+      <p class="kicker">Portraits &amp; silhouettes</p>
+      <div class="tags"><span class="chip">Photoshop</span><span class="chip">Procreate</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/points-de-detail/" data-tags="">
+    <div class="cover"><img src="/img/pd-bandeau.jpg" width="1600" height="1600" alt="Points de détail : Dessins au point" loading="lazy" ></div>
+    <div class="body">
+      <h3>Points de détail</h3>
+      <p class="kicker">Dessins au point</p>
+      <div class="tags"><span class="chip">Stylos Sakura Pigma Micron</span><span class="chip">Scan</span><span class="chip">Photoshop</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/mon-ti-pei/" data-tags="">
+    <div class="cover"><img src="/img/run-letchi.jpg" width="1600" height="1600" alt="Mon ti péi : La Réunion, en dessins et en mots" loading="lazy" ></div>
+    <div class="body">
+      <h3>Mon ti péi</h3>
+      <p class="kicker">La Réunion, en dessins et en mots</p>
+      <div class="tags"><span class="chip">Stylos Sakura Pigma Micron</span><span class="chip">Feutres Promarker</span><span class="chip">Procreate</span><span class="chip">Calligraphie</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/vacarme/" data-tags="">
+    <div class="cover"><img src="/img/cal-miron.jpg" width="2000" height="1429" alt="Vacarme : Calligraphies de citations d'auteurs" loading="lazy" ></div>
+    <div class="body">
+      <h3>Vacarme</h3>
+      <p class="kicker">Calligraphies de citations d'auteurs</p>
+      <div class="tags"><span class="chip">Promarker noir</span><span class="chip">Posca vert foncé</span><span class="chip">Calligraphie</span></div>
+    </div>
+  </a>
+  <a class="card" href="/projets/hors-serie/" data-tags="">
+    <div class="cover"><img src="/img/hs-jour.jpg" width="1600" height="1600" alt="Hors-série : Illustration pour écran" loading="lazy" ></div>
+    <div class="body">
+      <h3>Hors-série</h3>
+      <p class="kicker">Illustration pour écran</p>
+      <div class="tags"><span class="chip">Adobe Illustrator</span></div>
+    </div>
+  </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fabrication">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Côté fabrication</h2>
+      <p>Treize ans entre studio et atelier, de la prépresse à l'impression&nbsp;: un bon créatif est d'abord un très bon technicien.</p>
+    </div>
+    <div class="fab">
+      <div class="box a">
+        <span class="label">Prépresse &amp; automatisation</span>
+        <p class="big">15 → &lt;&nbsp;2&nbsp;min</p>
+        <p>par fichier, chez BS Graphic (étiquettes flexo et numérique). J'ai préparé l'audit de la mise en place d'Esko, déployé les flux avec un ingénieur formateur, puis écrit mes propres flux, scripts d'action et règles conditionnelles.</p>
+      </div>
+      <div class="box b">
+        <span class="label">Papier &amp; finitions</span>
+        <h3>Le papier se choisit dès l'idée</h3>
+        <p>Pour mes cartes, je fais tout&nbsp;: l'idée, le choix du papier, le graphisme et la production imprimée.</p>
+        <div class="chips"><span class="chip">Colorplan</span><span class="chip">Dorure</span><span class="chip">Coins arrondis</span><span class="chip">Pliages</span></div>
+      </div>
+      <div class="box d">
+        <span class="label" style="background:#fff;color:var(--ink)">Méthode</span>
+        <h3>Un fichier, trois sorties</h3>
+        <p>Chaque fichier est pensé pour son support final&nbsp;: couleurs, résolution, formats et contraintes ne sont pas les mêmes selon qu'il part sur une presse, sur une machine de marquage, sur un écran ou sur le web.</p>
+        <div class="outs"><span>Impression</span><span>Marquage</span><span>Écran / Web</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="a-propos">
+  <div class="wrap">
+    <div class="sec-head"><h2>À propos</h2></div>
+    <div class="about">
+      <div class="text">
+        <p>Je suis designer graphique et directrice artistique, installée à Toulouse. En treize ans, j'ai appris à tenir un projet de bout en bout&nbsp;: la stratégie, la création, puis la fabrication, jusqu'à l'impression et la pose. Identités visuelles et chartes, supports marketing, mise en page, retouche photo, illustration, décors grand format, prépresse et automatisation des flux.</p>
+        <p>Formée aux Gobelins en productions graphiques, j'ai aussi un master de cheffe de projet marketing &amp; communication et des certificats HTML5 et CSS3. Ailleurs&nbsp;: dessin, photographie, littérature.</p>
+        <div class="tools">
+          <span class="chip">Illustrator</span><span class="chip">InDesign</span><span class="chip">Photoshop</span><span class="chip">Acrobat</span><span class="chip">Canva</span><span class="chip">CapCut</span><span class="chip">WordPress</span><span class="chip">HTML5 · CSS3</span><span class="chip">Esko (AE, ArtPro+, WebCenter)</span><span class="chip">RIP Caldera</span>
+        </div>
+      </div>
+      <ol class="timeline">
+        <li><span class="y">2025 → auj.</span><span><b>BS Graphic</b>, Toulouse<br><span class="r">Cheffe de projet &amp; responsable PAO</span></span></li>
+        <li><span class="y">2015 → auj.</span><span><b>Indépendante</b><br><span class="r">Designer graphique : logos, chartes, illustration, décors</span></span></li>
+        <li><span class="y">2021 → 2023</span><span><b>Société Bordelaise de Reproduction</b><br><span class="r">DA graphiste &amp; imprimeuse</span></span></li>
+        <li><span class="y">2020 → 2021</span><span><b>Berg Imprimerie</b>, Bordeaux<br><span class="r">DA graphiste &amp; imprimeuse</span></span></li>
+        <li><span class="y">2018 → 2020</span><span><b>Full Ace</b><br><span class="r">Graphiste branding</span></span></li>
+        <li><span class="y">2017 → 2018</span><span><b>Bernicia</b><br><span class="r">Graphiste &amp; imprimeuse</span></span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>On en parle&nbsp;?</h2>
+      <p class="contact-lede">Un poste, une mission ou un projet de communication visuelle&nbsp;: écrivez-moi ou appelez-moi.</p>
+    </div>
+    <div class="lines">
+      <div class="line"><span class="k">E-mail</span><a href="mailto:maeva.lastecoueres@etik.com" id="mail">maeva.lastecoueres@etik.com</a><button type="button" class="copy" data-copy="maeva.lastecoueres@etik.com">Copier</button></div>
+      <div class="line"><span class="k">Téléphone</span><a href="tel:+33633181332">06 33 18 13 32</a><button type="button" class="copy" data-copy="06 33 18 13 32">Copier</button></div>
+      <div class="line"><span class="k">Ville</span><span class="v">Toulouse</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© Maëva Lastécouères, designer graphique à Toulouse, 2026</span><a href="#accueil">Haut de page</a></div></footer>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-bar">
+    <div class="nav"><button type="button" id="prev">← Précédent</button><button type="button" id="next">Suivant →</button></div>
+    <button type="button" class="close" id="close">Fermer</button>
+  </div>
+  <div id="dlg-body"></div>
+</dialog>
+
+<script>
+const DIMS = {"berg-cata-affiches": [993, 662], "berg-cata-carterie": [993, 662], "berg-cata-marketing": [993, 662], "berg-cata-office": [993, 662], "berg-charte": [1053, 745], "berg-construction": [1053, 745], "berg-couleurs": [1053, 745], "berg-logo-noir": [1053, 745], "berg-planche": [2000, 1610], "berg-printwithlove": [1053, 745], "berg-punchline": [1053, 745], "berg-typos": [1053, 745], "carte-avocat": [1024, 729], "carte-berg-dorure": [1024, 683], "carte-coins": [1024, 605], "carte-ferme": [1024, 684], "carte-logo": [1024, 768], "co-01": [1600, 1064], "co-03": [1600, 1600], "co-06": [1600, 1600], "co-07": [1600, 1600], "co-09": [1600, 1600], "co-10": [1600, 1600], "co-11": [1600, 1600], "co-12": [1600, 1600], "co-13": [1600, 1520], "co-14": [1600, 1600], "fp-carre": [1024, 768], "fp-carton-reponse": [739, 1600], "fp-pliage": [739, 1600], "fp-save-the-date": [739, 1600], "fp-vous-venez": [739, 1600], "gaby-cartes": [1800, 1227], "gaby-devanture": [683, 1024], "gaby-tampon": [1800, 1350], "gaby-tshirts": [1800, 1800], "hs-jour": [1600, 1600], "hs-nuit": [1600, 1600], "kotci-broderie": [1800, 1200], "kotci-crop": [1800, 1201], "kotci-embossage": [1800, 1200], "kotci-enseigne": [1488, 1488], "kotci-hoodie": [1800, 1800], "kotci-jeux": [936, 988], "kotci-manteau": [1600, 1600], "kotci-monogramme": [936, 988], "kotci-papeterie": [1800, 1200], "kotci-sacs": [1800, 1200], "kotci-sneakers": [1800, 1013], "kotci-typo": [936, 988], "lf-chemin": [1600, 1600], "lf-eglise-d1": [1389, 1389], "lf-eglise-d2": [1331, 1331], "lf-eglise": [1600, 1066], "lf-fenetre": [1600, 1600], "lf-fleche-d1": [1598, 1600], "lf-fleche-d2": [1598, 1600], "lf-fleche": [1600, 1138], "lf-maison-d1": [1600, 1600], "lf-maison-d2": [1600, 1600], "lf-maison": [1600, 1068], "lf-palmier-d1": [1600, 1600], "lf-palmier-d2": [1600, 1600], "lf-palmier": [1600, 1066], "lf-pin-d1": [815, 815], "lf-pin-d2": [907, 907], "lf-pin": [1600, 1066], "locadillos-casquette": [1800, 1800], "ma-papeterie": [1800, 1200], "ma-tampon": [1800, 1350], "ma-vitrine": [1800, 1286], "opus-boissons-1": [659, 927], "opus-boissons-2": [659, 927], "opus-depliant-ext": [1304, 927], "opus-depliant-int": [1304, 927], "opus-menu-couv": [641, 910], "opus-menu-formules": [641, 910], "pd-bandeau": [1600, 1600], "pd-cou": [1600, 1600], "pd-dos": [1600, 1549], "pd-main-jaune": [1600, 1600], "pd-main": [1600, 1600], "pd-nuque": [1600, 1600], "pd-petrus-1": [1600, 1600], "pd-petrus-2": [1024, 1024], "pd-yeux": [1600, 1600], "ricard-fresque": [2800, 470], "ricard-pose": [1600, 962], "run-banane": [1600, 1600], "run-lambrequins": [1600, 1600], "run-letchi": [1600, 1600], "run-paille": [1600, 1600], "rush-avant-piscine": [1536, 1024], "rush-avant-super": [1800, 1012], "rush-boulangerie": [1800, 1012], "rush-commun-dj": [458, 1200], "rush-commun-penseur": [427, 1200], "rush-commun-venus": [470, 1200], "rush-conserves": [1800, 1013], "rush-mrs-aioli": [842, 902], "rush-mrs-ballon": [446, 1200], "rush-mrs-bouillabaisse": [1116, 677], "rush-mrs-caisse": [1022, 882], "rush-mrs-fougasse": [1300, 875], "rush-mrs-invader": [1200, 891], "rush-mrs-jul": [501, 1200], "rush-mrs-laser": [2600, 352], "rush-mrs-navettes-sachet": [1025, 921], "rush-mrs-navettes-vitrine": [1400, 760], "rush-mrs-panisses": [1247, 768], "rush-mrs-pastaga": [1127, 876], "rush-mrs-piscine": [2600, 517], "rush-mrs-porte": [1200, 2383], "rush-mrs-rayon": [1246, 826], "rush-mrs-rosace": [845, 916], "rush-mrs-sardines": [1107, 810], "rush-mrs-super": [2800, 623], "rush-nice-bocaux": [1871, 350], "rush-nice-caisses": [1399, 1144], "rush-nice-chaise": [1173, 1173], "rush-nice-cigales": [677, 834], "rush-nice-coffret": [1103, 1103], "rush-nice-galets": [774, 377], "rush-nice-laser": [2600, 357], "rush-nice-maraicher": [1400, 1205], "rush-nice-olives": [1454, 377], "rush-nice-pains": [1036, 889], "rush-nice-pains2": [996, 983], "rush-nice-porte": [761, 1400], "rush-nice-sardines": [2020, 364], "rush-nice-super": [2600, 698], "rush-nice-vitrine": [1373, 901], "rush-piscine-illu": [2400, 443], "rush-piscine-photo": [1800, 1012], "rush-plan-murs": [1057, 886], "rush-salle": [1800, 1012], "rush-tlse-ballon": [467, 1200], "rush-tlse-bigflo": [1200, 1142], "rush-tlse-boul-mur": [1287, 621], "rush-tlse-caisse": [747, 771], "rush-tlse-cassoulet": [992, 736], "rush-tlse-croustade": [1400, 828], "rush-tlse-dupont": [561, 1200], "rush-tlse-eclair": [742, 492], "rush-tlse-fenetra": [1400, 906], "rush-tlse-foiegras": [1316, 911], "rush-tlse-garbure": [1072, 716], "rush-tlse-laser": [2600, 385], "rush-tlse-mur": [2600, 664], "rush-tlse-rustique": [812, 867], "rush-tlse-saucisse": [1360, 896], "rush-tlse-violette-liqueur": [592, 671], "rush-tlse-vue": [1400, 1167], "sister-etiquettes": [1800, 1800], "sister-floral": [1772, 1772], "sister-logo": [1772, 1772], "sister-motif": [1772, 1772], "sister-sacs": [1800, 1800], "spm-enseigne": [1488, 1488], "spm-logo-noir": [1000, 1000], "spm-logo": [1000, 1000], "spm-mug": [1800, 1715], "spm-ordi": [1800, 1201], "spm-stickers": [1800, 1800], "run-gouzou": [1600, 1600], "run-cadre": [1600, 1600], "cal-dickinson": [2000, 1429], "cal-coulon": [2000, 1429], "cal-miron": [2000, 1429], "bague01-avant": [1600, 1600], "bague02-avant": [1600, 1600], "bague01-apres": [1600, 1600], "bague02-apres": [1600, 1600], "bracelet-cuir-apres": [1600, 1600], "bracelet-cuir-avant": [1600, 1600], "presentoir-apres": [1600, 1600], "presentoir-avant": [1600, 1600], "jonc-or-apres": [1600, 1600], "jonc-or-avant": [1600, 1600], "bague-or-apres": [1600, 1600], "bague-or-avant": [1600, 1600], "locadillos-avant": [700, 700], "locadillos-apres": [700, 700], "locadillos-negatif": [700, 700], "locadillos-vitrine": [767, 568], "berg-flyer": [1600, 1280], "berg-depliant": [1100, 880], "berg-carte-qualite": [1100, 733], "berg-vitrine-atelier": [1600, 1030], "berg-vitrine-boutique": [1600, 901], "hdl-swot": [1600, 1132], "hdl-kpi": [1600, 1132], "hdl-packages": [1600, 1132], "hdl-objectifs": [1600, 1132], "hdl-fidelite": [1600, 1132], "hdl-gantt": [1600, 1132], "opus-mockup": [1600, 1276]};
+const TAGS = {identite:'Identité visuelle', print:'Print & édition', decor:'Décor & illustration', signaletique:'Signalétique', retouche:'Retouche photo', marketing:'Marketing'};
+const P = [
+ {id:'rush', title:'Rush Action Game', kicker:'Décors de salles · illustration grand format', color:'var(--pop)', tags:['decor','signaletique'], cover:'rush-salle', pos:'40% 50%',
+  role:['Illustration','Refonte des décors','Personnalisation par ville','Mise au format','Plans de pose'],
+  text:["Rush Action Game est un réseau de salles d'action game en franchise. J'ai fait la refonte des décors des salles Piscine et Super, puis j'ai personnalisé les salles Super et Laser pour chaque franchise : chaque ville son terroir, ses produits, ses références et ses personnalités. Pour chaque franchise, j'ai aussi mis au format et adapté les salles Jenga et Memory.",
+        "Quand une référence touchait une marque, je l'ai détournée : à Marseille, le 13 du département remplace le nom d'une marque de pastis.",
+        "Toutes les illustrations sont dessinées à la main, sans IA : par principe, et par cohérence avec l'engagement de Rush auprès d'une association environnementale."],
+  g:[['#','La refonte : avant, après'],
+     [['rush-avant-super','rush-salle'],'Salle Super : avant la refonte, puis après. Photo de droite : talz.',1],
+     [['rush-avant-piscine','rush-piscine-photo'],'Salle Piscine : le Swim Club d\'origine, puis le Motel California. Photo de droite : talz.',1],
+     ['rush-conserves','La Supérette après la refonte : rayon conserves & terroir. Photo : talz.'],
+     ['rush-boulangerie','Vitrine de la boulangerie. Photo : talz.'],
+     ['#','Toulouse'],
+     ['rush-tlse-mur','Salle Super : le mur complet, de la boulangerie à la porte d\'entrée.',1],
+     [['rush-tlse-boul-mur','rush-tlse-vue'],'Le mur de la boulangerie, et le dôme de la Grave derrière la porte de la supérette.',1],
+     [['rush-tlse-rustique','rush-tlse-croustade','rush-tlse-eclair'],'Le rustique du Lauragais, les croustades et les chocolatines, les éclairs à la violette.',1],
+     ['##','Des packagings inventés'],
+     [['rush-tlse-fenetra','rush-tlse-violette-liqueur'],'Le gâteau du Fénétra, spécialité de la région toulousaine, et la liqueur de violette.',1],
+     [['rush-tlse-cassoulet','rush-tlse-garbure'],'Le « Cassoulet d\'Antan » au confit de canard et la soupe garbure au canard gras.',1],
+     [['rush-tlse-saucisse','rush-tlse-foiegras','rush-tlse-caisse'],'« L\'Authentique » saucisse de Toulouse, le foie gras d\'oie, et les sacs à la croix occitane près de la caisse.',1],
+     ['##','La salle Laser'],
+     ['rush-tlse-laser','Salle Laser.',1],
+     [['rush-tlse-bigflo','rush-tlse-dupont','rush-tlse-ballon'],'Bigflo & Oli, en composition originale ; le buste d\'Antoine Dupont ; le ballon du Stade Toulousain.',1],
+     ['##','La salle Piscine'],
+     ['rush-piscine-illu','Le Motel California redessiné selon les surfaces et les contraintes de la salle.',1],
+     ['rush-plan-murs','Le plan de pose de la salle Piscine, vue de dessus : chaque mur numéroté, de M1 à M4.',2],
+     ['#','Marseille'],
+     ['rush-mrs-super','Salle Super : les quatre murs, de 3,16 à 3,29 m de long sur 2,90 m de haut. Comme chaque décor Rush, elle se prépare comme un chantier : plan de pose mur par mur, fichiers montés au 1/10e, éléments de la salle et enseignes cotés pour la pose.',1],
+     [['rush-mrs-fougasse','rush-mrs-navettes-vitrine','rush-mrs-panisses'],'La boulangerie : fougasses, navettes et panisses.',1],
+     [['rush-mrs-porte','rush-mrs-rayon'],'Notre-Dame-de-la-Garde derrière la porte, et le rayon des sardines et du rosé.',1],
+     ['##','Des packagings inventés'],
+     [['rush-mrs-sardines','rush-mrs-rosace'],'Les sardines « Natchure » et « à la provençale » de Marius Cesario, pêcheur indépendant, et le rosé « La Rosace de Marseille ».',1],
+     [['rush-mrs-pastaga','rush-mrs-caisse'],'Le coffret Pastaga, avec le 13 du département, et la caisse de rosé.',1],
+     [['rush-mrs-bouillabaisse','rush-mrs-navettes-sachet','rush-mrs-aioli'],'La bouillabaisse en boîte, les sachets de navettes, l\'aïoli et la tapenade noire.',1],
+     ['##','La salle Laser'],
+     ['rush-mrs-laser','Salle Laser.',1],
+     [['rush-mrs-invader','rush-mrs-jul','rush-mrs-ballon'],'Un pixel art à la manière d\'Invader, avec le 13 du département ; le buste de Jul ; le ballon d\'or sur son socle de l\'OM.',1],
+     ['##','La salle Piscine'],
+     ['rush-mrs-piscine','Les cadres rouges délimitent les murs et les éléments de la salle ; l\'enseigne néon est cotée pour la pose.',1],
+     ['#','Nice'],
+     ['rush-nice-super','Salle Super : la boulangerie, le maraîcher, les conserves & terroir et la porte.',1],
+     [['rush-nice-pains','rush-nice-vitrine','rush-nice-pains2'],'La boulangerie : fougasse, pain rustique et tradition ; en vitrine, pan bagnat, socca, pissaladière, viennoiseries et tropézienne.',1],
+     [['rush-nice-maraicher','rush-nice-porte'],'L\'étal du maraîcher, et la mer derrière la porte.',1],
+     ['##','Des packagings inventés'],
+     [['rush-nice-coffret','rush-nice-caisses'],'Le rosé « Le Gris d\'Azur », en coffret et en caisses.',1],
+     [['rush-nice-galets','rush-nice-olives'],'Les sachets « Galets niçois » et les bocaux d\'olives « Olive Ô Nice ».',1],
+     ['rush-nice-bocaux','Pistou au basilic et tapenade noire.',1],
+     ['rush-nice-sardines','Les sardines.',1],
+     ['##','La salle Laser'],
+     ['rush-nice-laser','Salle Laser.',1],
+     [['rush-nice-chaise','rush-nice-cigales'],'La chaise bleue de Nice et des cigales murales en céramique.',1],
+     ['#','Dans toutes les franchises'],
+     [['rush-commun-venus','rush-commun-penseur','rush-commun-dj'],'La Vénus qui « dab », le Penseur au téléphone et le DJ antique.',1]]},
+ {id:'kotci', title:'KOTCI', kicker:'Identité visuelle · streetwear', color:'var(--lilac)', tags:['identite'], cover:'kotci-sacs',
+  role:['Logo & monogramme','Typographie','Charte graphique','Déclinaisons'],
+  text:["KOTCI est une marque de vêtements streetwear « chic » pour les femmes : des femmes qu'on sait fortes, félines et combatives. La marque voulait un pictogramme fort, comme les grandes enseignes, et aussi un logo texte.",
+        "J'ai dessiné le monogramme K, construit les déclinaisons typographiques et la charte, puis simulé l'identité sur ses supports : broderie, embossage, enseigne, textile, sacs et sneakers."],
+  g:[['kotci-monogramme','Le monogramme et sa trame.'],['kotci-typo','Déclinaisons typographiques.'],['kotci-jeux','Jouer avec le logo : superpositions et couleurs.'],['kotci-hoodie','Hoodie.'],
+     ['kotci-papeterie','Papeterie.',1],['kotci-broderie','Broderie.'],['kotci-embossage','Embossage.'],['kotci-enseigne','Enseigne en relief.'],['kotci-manteau','Manteau.'],
+     ['kotci-sacs','Sacs.',1],['kotci-sneakers','Sneakers.'],['kotci-crop','Sweat crop.']]},
+ {id:'opus-34', title:'Opus 34', kicker:'Menus & dépliant · cuisine et bar', color:'#2E5E4A', light:1, tags:['print'], cover:'opus-mockup', pos:'50% 50%',
+  role:['Concept','Mise en page','Menus','Carte des boissons','Dépliant A5'],
+  text:["Opus 34, cuisine & bar à Bordeaux, se présente comme « le QG des artistes ». Son nom fait référence à l'opus 34 de Chopin, un recueil de trois valses.",
+        "J'ai proposé d'y associer l'univers de Mondrian. Amateur de jazz et de boogie-woogie, le peintre a su traduire le rythme de la musique en lignes et en aplats ; le chef d'Opus 34, lui, cherche l'harmonie et l'émotion dans ses assiettes. La grille de Mondrian structure donc chaque support, aux couleurs de la maison.",
+        "Menus, carte des boissons et dépliant A5 partagent la même grille."],
+  g:[['opus-mockup','La carte, extérieur et intérieur, en mise en situation.',1],['opus-depliant-ext','Dépliant A5, extérieur.',1],['opus-depliant-int','Dépliant A5, intérieur.',1],['opus-menu-couv','Couverture du menu.'],['opus-menu-formules','Les formules : la symphonie, le duo, le soliste.'],
+     ['opus-boissons-1','Carte des boissons, recto.'],['opus-boissons-2','Carte des boissons, verso.']]},
+ {id:'spm', title:'SPM', kicker:'Identité visuelle · sport & psychologie', color:'#7FD6DF', tags:['identite'], cover:'spm-stickers',
+  role:['Logo','Déclinaisons'],
+  text:["SPM, pour Sport & Psycho par Maroussia : le logo de Maroussia Paré, psychologue clinicienne et ancienne athlète olympique d'athlétisme.",
+        "Elle a sa pratique de psychologue. Athlète, elle animait aussi une chaîne et des conférences pour relier sport et psychologie, autour de la gestion du stress et de la performance."],
+  g:[['spm-logo','Logo couleur.'],['spm-logo-noir','Version noire.'],['spm-enseigne','Enseigne en relief.'],['spm-mug','Mug.'],['spm-stickers','Stickers.'],['spm-ordi','La chaîne Sport & Psycho.']]},
+ {id:'berg', title:'Berg Imprimerie', kicker:'Charte, communication & marketing · imprimerie', color:'var(--orange)', tags:['identite','print','signaletique','marketing'], cover:'berg-carte-qualite',
+  role:['Charte graphique','Marketing','Flyer & dépliant','Vitrophanies','Catalogue','Communication interne'],
+  text:["De 2020 à 2021, j'étais cheffe de projet, DA graphiste et imprimeuse chez Berg Imprimerie, à Bordeaux, aux machines de marquage comme à la pose. J'y ai travaillé sur la communication interne : charte graphique, signature #BERGIMPRIMERIE, catalogue et supports.",
+        "Côté marketing, j'ai porté plusieurs supports de l'idée à l'objet fini, choix du produit compris : un flyer glissé dans les sacs des plus gros clients et des nouveaux, pour les fidéliser ; un dépliant qui présente l'imprimerie et tous ses services, distribué chez des commerces partenaires et à l'accueil ; une carte « Qualité vérifiée » jointe aux commandes.",
+        "J'ai aussi conçu les vitrophanies de l'atelier et de la boutique, posées telles quelles ; faute de photos des devantures, elles sont présentées ici en photomontage. Le décor [[ricard|Ricard]], présenté dans sa propre fiche, est né chez Berg lui aussi.",
+        "Le catalogue 2020 est resté inachevé : voici ses pages abouties."],
+  g:[['#','Charte graphique'],
+     ['berg-charte','Charte graphique, couverture.'],['berg-logo-noir','Le logo sur fond noir.'],['berg-construction','Construction et zone de sécurité.'],['berg-couleurs','Couleurs du logo.'],
+     ['berg-punchline','La punchline #BERGIMPRIMERIE.'],['berg-typos','Typographies.'],
+     ['#','Marketing'],
+     ['berg-flyer','Flyer de fidélisation : un avis Google ou un abonnement aux réseaux, et -10 % sur la prochaine commande.'],['berg-depliant','Dépliant de présentation : les réalisations et tous les services de l\'imprimerie.'],
+     ['berg-carte-qualite','Carte « Qualité vérifiée », dont j\'ai eu l\'idée : à la fois certificat de contrôle qualité et remerciement, sur carton noir 540 g avec dorure argent.'],['berg-printwithlove','Carte de remerciement « Print with Love ».'],
+     ['#','Vitrines et supports'],
+     ['berg-vitrine-atelier','L\'atelier : « Rassurez-vous, on n\'imprime pas qu\'en bleu », les services, et l\'orientation vers la boutique, à 50 m. Le « barbe à papa » est un intrus volontaire, pour faire sourire et marquer les esprits.',1],
+     ['berg-vitrine-boutique','La boutique : la signature « Print with Love », les services, les horaires et l\'offre plexiglas et Dibond.',1],
+     ['berg-planche','Planche : papeterie, sacs, véhicules et autres supports.',1],
+     ['#','Catalogue 2020'],
+     ['berg-cata-carterie','Catalogue : carterie.'],['berg-cata-office','Catalogue : office.'],['berg-cata-marketing','Catalogue : marketing.'],['berg-cata-affiches','Catalogue : affiches.']]},
+ {id:'hotel-du-louvre', title:'Hôtel du Louvre', kicker:'Plan marketing · cas pratique de formation', color:'#A33B32', light:1, tags:['marketing'], cover:'hdl-packages', pos:'50% 60%',
+  role:['Objectifs SMART','Benchmark','SWOT','Personas','SEO & SEA','KPI & budget','Mise en page InDesign'],
+  text:["Cas pratique de mon Master Chef·fe de projet Marketing & communication, obtenu en août 2024 : une campagne d'acquisition de six mois pour générer du trafic sur le site de l'Hôtel du Louvre après sa rénovation, et convertir les visiteurs en clients.",
+        "Un plan de 43 pages, de l'étude de marché au retour sur investissement : objectifs SMART, benchmark de cinq concurrents directs et indirects, SWOT, cibles et personas, plan d'action avec référencement naturel et payant, suivi des KPI, Gantt et budget. Mis en page sur InDesign, puis présenté en soutenance.",
+        "Exercice sans lien avec l'hôtel : les illustrations et le logo viennent de sa fiche de présentation publique."],
+  g:[['hdl-swot','Le SWOT : forces, faiblesses, opportunités et menaces.',1],
+     ['hdl-objectifs','Les quatre objectifs SMART de la campagne.',1],
+     ['hdl-kpi','Les KPI, suivis chaque semaine, chaque mois, chaque trimestre et en fin de campagne.',1],
+     ['hdl-fidelite','Le programme de fidélité à trois niveaux, avec un exemple concret de parcours client.',1],
+     ['hdl-packages','Les packages thématiques, de la culture à la romance : un visuel par offre.',1],
+     ['hdl-gantt','Le diagramme de Gantt : chaque mission, son équipe et son calendrier.',1]]},
+ {id:'chez-gaby', title:'Chez Gaby', kicker:'Identité visuelle · restaurant', color:'#5FD3C0', tags:['identite','signaletique'], cover:'gaby-cartes',
+  role:['Logo','Déclinaisons','Devanture'],
+  text:["Chez Gaby était un restaurant de Biarritz, fermé depuis : fruits de mer et bon vin, ambiance vieux copains, « enfants terribles », feel good.",
+        "Le logo et ses déclinaisons : cartes, tampon, t-shirts et devanture."],
+  g:[['gaby-devanture','La devanture.'],['gaby-tshirts','T-shirts.'],['gaby-cartes','Cartes de visite.'],['gaby-tampon','Tampon.']]},
+ {id:'maison-astucieuse', title:'Maison Astucieuse', kicker:'Identité visuelle · architecture d\'intérieur', color:'#C9734F', light:1, tags:['identite'], cover:'ma-vitrine',
+  role:['Création du logo','Déclinaisons'],
+  text:["Maison Astucieuse, par Emma, architecte d'intérieur. Une création de logo complète, ici simulée en vitrine, sur un tampon et sur la papeterie."],
+  g:[['ma-vitrine','En vitrine.',1],['ma-tampon','Tampon.'],['ma-papeterie','Papeterie.']]},
+ {id:'carterie', title:'Carterie & faire-part', kicker:'Print · papier & finitions', color:'var(--blue)', light:1, tags:['print'], cover:'carte-avocat',
+  role:['Création','Choix du papier','Graphisme','Production imprimée'],
+  text:["Des cartes dont j'ai fait toute la création : de l'idée au choix du papier, du graphisme à la production imprimée.",
+        "Les faire-part suivent la même logique, en conception totale : save the date, dépliant de 4 pages, carton réponse."],
+  g:[['carte-avocat','Carte de visite d\'avocat, logo texturé.'],['carte-logo','Carte de visite, après création du logo.'],['carte-berg-dorure','Carte de contrôle Berg : Colorplan et dorure.'],['carte-coins','Carte de visite à coins arrondis.'],
+     ['carte-ferme','Carte cadeau, La Ferme de B.'],['fp-carre','Faire-part carré (noms fictifs).'],['fp-save-the-date','Save the date.'],['fp-pliage','Le faire-part, un dépliant de 4 pages, avec le carton réponse posé dessus ; à l\'envoi, le carton est glissé à l\'intérieur.'],['fp-carton-reponse','Carton réponse.'],['fp-vous-venez','« Alors… vous venez ? »']]},
+ {id:'ricard', title:'Ricard', kicker:'Décor grand format · histoire de marque', color:'#1B2A8F', light:1, tags:['decor'], cover:'ricard-pose', pos:'40% 70%',
+  role:['Composition','Traitement graphique','Fichier grand format'],
+  text:["Un visuel qui retrace l'histoire de Ricard, pour les usines Ricard en Gironde, réalisé et posé quand j'étais chez [[berg|Berg Imprimerie]]. Ricard a envoyé les photos ; j'ai fait tout le reste."],
+  g:[['ricard-fresque','Le visuel.',1],['ricard-pose','La pose sur site.',1]]},
+ {id:'locadillos', title:'Locadillos', kicker:'Refonte de logo & branding · comptoir gourmet', color:'var(--ink)', light:1, tags:['identite','signaletique'], cover:'locadillos-vitrine',
+  role:['Refonte du logo','Branding','Versions positive et négative','Vitrophanie','Simulations'],
+  text:["En 2021, j'ai mené la refonte du logo et du branding de Locadillos, un comptoir gourmet de montaditos à Bordeaux : le logo en version positive et négative, puis ses applications.",
+        "Pour que l'équipe se projette, j'ai proposé une vitrophanie en photomontage sur sa vitrine : elle lui a tant plu qu'elle l'a fait réaliser. La casquette a suivi le même chemin, d'abord simulée, puis produite."],
+  g:[[['locadillos-avant','locadillos-apres','locadillos-negatif'],'Avant : le logo d\'origine, dans sa version pour l\'adresse de Biarritz, aujourd\'hui fermée. Après : la refonte, en positif et en négatif.',1],
+     ['locadillos-vitrine','La vitrophanie proposée en photomontage sur la vitrine, puis réalisée.'],
+     ['locadillos-casquette','La casquette, simulée avant production.']]},
+ {id:'sister', title:'Sister', kicker:'Projet personnel · identité de marque', color:'#1E5A48', light:1, tags:['identite'], cover:'sister-floral',
+  role:['Logo','Motifs','Simulations'],
+  text:["Une marque de vêtements imaginée avec ma sœur. Le logo coupe le mot en deux, SIS / TER, et chaque motif vient l'habiller."],
+  g:[['sister-motif','Le logo et son motif bleu.'],['sister-floral','Version florale.'],['sister-logo','Logo sur fond vert.'],['sister-etiquettes','Étiquettes.'],['sister-sacs','Sacs.',1]]},
+ {id:'bijoux-cn', title:'Bijoux CN', kicker:'Retouche photo · bijouterie', color:'#9CCFCB', tags:['retouche'], cover:'jonc-or-apres', pos:'50% 0%',
+  role:['Détourage','Retouche','Chromie des alliages','Photoshop'],
+  text:["Retouche de photos de bijoux pour Bijoux CN, pendant mon alternance.",
+        "Chaque photo est détourée sur des calques séparés : le métal, l'empierré et les pierres. Viennent ensuite la retouche et la chromie de chaque alliage, calée sur les références chromiques de l'entreprise en or jaune, or rose, argent, acier et céramique, pour que les bijoux restent harmonieux d'un support à l'autre : catalogues, affiches, flyers.",
+        "Les fonds, je les ai ajoutés pour mettre les bijoux en valeur. Faites glisser chaque curseur pour comparer l'avant et l'après."],
+  g:[[{ba:['jonc-or-avant','jonc-or-apres']},'Jonc doré : la chromie est calée sur un bijou de référence, visible en bas à gauche (« ref or »).'],
+     [{ba:['bague-or-avant','bague-or-apres']},'Bague dorée et empierrée.'],
+     [{ba:['bague01-avant','bague01-apres']},'Bague à volutes.'],
+     [{ba:['bague02-avant','bague02-apres']},'Bague entrelacée.'],
+     [{ba:['bracelet-cuir-avant','bracelet-cuir-apres']},'Bracelet en cuir, jamais photographié auparavant : la couleur de l\'intérieur est calée sur le bijou lui-même.'],
+     [{ba:['presentoir-avant','presentoir-apres']},'Présentoir de boucles d\'oreilles : le support rendu translucide, les pierres ravivées.']]},
+ {id:'lignes-de-fuite', group:'carnet', title:'Lignes de fuite', kicker:'Architecture & paysages', color:'#D9E4F2', tags:[], cover:'lf-eglise', pos:'50% 45%', roleLabel:'Technique',
+  role:['Procreate','Mise en situation sur Photoshop'],
+  text:["Des bâtiments et des arbres, souvent vus d'en bas : dessinés à la main sur Procreate, puis mis en situation sur Photoshop."],
+  g:[['lf-eglise','Église au clocher rouge et ses araucarias.',1],[['lf-eglise-d1','lf-eglise-d2'],'Détails.',1],
+     ['lf-fleche','Flèche gothique, en série de quatre cadres.',1],[['lf-fleche-d1','lf-fleche-d2'],'Détails.',1],
+     ['lf-maison','Maison aux moulures turquoise.',1],[['lf-maison-d1','lf-maison-d2'],'Détails.',1],
+     ['lf-palmier','Palmier devant une porte en bois.',1],[['lf-palmier-d1','lf-palmier-d2'],'Détails.',1],
+     ['lf-pin','Pin sur ciel d\'aquarelle.',1],[['lf-pin-d1','lf-pin-d2'],'Détails.',1],
+     [['lf-fenetre','lf-chemin'],'Une fenêtre vue d\'en bas, en carte carrée ; un chemin sous les arbres.',1]]},
+ {id:'clair-obscur', group:'carnet', title:'Clair-obscur', kicker:'Portraits & silhouettes', color:'#141414', light:1, tags:[], cover:'co-14', roleLabel:'Technique',
+  role:['Photoshop','Procreate'],
+  text:["Des visages et des corps qui sortent de l'ombre. Dessins numériques, sur Photoshop et Procreate."],
+  g:[['co-14','Profil sur fond orange.',1],[['co-10','co-07'],'Visage en bleu ; un œil.',1],[['co-06','co-03'],'Silhouette ; visage dans la lumière.',1],
+     [['co-12','co-11'],'Chevelure à contre-jour ; profil à peine éclairé.',1],[['co-09','co-13'],'Lignes de lumière.',1],['co-01','Corps allongé.',1]]},
+ {id:'points-de-detail', group:'carnet', title:'Points de détail', kicker:'Dessins au point', color:'#FFFFFF', tags:[], cover:'pd-bandeau', roleLabel:'Technique',
+  role:['Stylos Sakura Pigma Micron','Scan','Photoshop'],
+  text:["Des fragments dessinés point par point : un regard, une nuque, une main. Stylos Sakura Pigma Micron sur papier, scannés et optimisés sur Photoshop."],
+  g:[['pd-yeux','Le regard.',1],['pd-cou','Chevelure au vent.',1],['pd-bandeau','En bandeau.',1],[['pd-nuque','pd-dos'],'La nuque ; le dos.',1],[['pd-main','pd-main-jaune'],'Deux mains.',1],
+     ['##','Essais pour un livre'],[['pd-petrus-1','pd-petrus-2'],'Essais d\'illustration au point pour un projet de livre consacré à Petrus. Taches de vin ajoutées sur Photoshop.',1]]},
+ {id:'mon-ti-pei', group:'carnet', title:'Mon ti péi', kicker:'La Réunion, en dessins et en mots', color:'#F2C230', tags:[], cover:'run-letchi', roleLabel:'Technique',
+  role:['Stylos Sakura Pigma Micron','Feutres Promarker','Procreate','Calligraphie'],
+  text:["Un élément de La Réunion par dessin, entouré des expressions qui s'y rattachent.",
+        "Stylos Sakura Pigma Micron et feutres Promarker sur papier, repris sur Procreate. Textes et calligraphie : Maëva Lastécouères."],
+  g:[['run-letchi','Le letchi.',1],[['run-paille','run-banane'],'Le paille-en-queue ; la feuille de bananier.',1],['run-lambrequins','Les lambrequins de la case.',1],
+     ['run-gouzou','Hommage au Gouzou, personnage créé par Jace.',1],
+     ['run-cadre','La Réunion en un seul dessin, avec un hommage au Gouzou de Jace : dessiné à la main sur Procreate, assemblé sur Photoshop pour l\'impression et l\'encadrement, 40 × 50 cm. Mise en situation.',1]]},
+ {id:'vacarme', group:'carnet', title:'Vacarme', kicker:'Calligraphies de citations d\'auteurs', color:'#1F5A3C', light:1, tags:[], cover:'cal-miron', roleLabel:'Technique',
+  role:['Promarker noir','Posca vert foncé','Calligraphie'],
+  text:["Pour chaque auteur, son nom en grand au centre, entouré d'un florilège de citations tirées de plusieurs de ses œuvres.",
+        "Promarker noir et Posca vert foncé. Calligraphie : Maëva Lastécouères. Les textes appartiennent à leurs auteurs."],
+  g:[['cal-dickinson','Textes d\'Emily Dickinson, tirés de ses *Poésies complètes*.',1],['cal-coulon','Textes de Cécile Coulon, tirés notamment de ses recueils *Les Ronces* et *Noir volcan*, et de son roman *Une bête au paradis*.',1],['cal-miron','Textes de Gaston Miron, tirés des poèmes de *L\'Homme rapaillé*.',1]]},
+ {id:'hors-serie', group:'carnet', title:'Hors-série', kicker:'Illustration pour écran', color:'#C9B8FF', tags:[], cover:'hs-jour', roleLabel:'Technique',
+  role:['Adobe Illustrator'],
+  text:["Une illustration pour fond d'écran, déclinée en mode jour et en mode nuit. Réalisée sur Adobe Illustrator."],
+  g:[[['hs-jour','hs-nuit'],'Mode jour ; mode nuit.',1]]}
+];
+
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const img = (n, alt, extra='') => `<img src="/img/${n}.jpg" width="${DIMS[n][0]}" height="${DIMS[n][1]}" alt="${esc(alt)}" loading="lazy" ${extra}>`;
+
+// Grille
+const card = p => `
+  <a class="card" href="#${p.id}" data-tags="${p.tags.join(' ')}">
+    <div class="cover">${img(p.cover, p.title + ' : ' + p.kicker, p.pos ? `style="object-position:${p.pos}"` : '')}</div>
+    <div class="body">
+      <h3>${esc(p.title)}</h3>
+      <p class="kicker">${esc(p.kicker)}</p>
+      <div class="tags">${p.group === 'carnet' ? p.role.map(r => `<span class="chip">${esc(r)}</span>`).join('') : p.tags.map(t => `<span class="chip" style="background:${t==='identite'?'var(--lilac)':t==='print'?'var(--pop)':t==='decor'?'var(--orange)':'#fff'}">${TAGS[t]}</span>`).join('')}</div>
+    </div>
+  </a>`;
+
+
+
+// Filtres
+const buttons = document.querySelectorAll('.filters button');
+function applyFilter(f){
+  let n = 0;
+  document.querySelectorAll('#grid .card').forEach(c => { const on = f === 'all' || c.dataset.tags.split(' ').includes(f); c.hidden = !on; if (on) n++; });
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === f)));
+  $('#count').textContent = n + (n > 1 ? ' projets' : ' projet');
+}
+buttons.forEach(b => b.addEventListener('click', () => applyFilter(b.dataset.f)));
+applyFilter('all');
+
+// Fiche projet
+const dlg = $('#dlg');
+let current = -1;
+function render(i){
+  const p = P[i]; current = i;
+  const fg = p.light ? '#fff' : 'var(--ink)';
+  $('#dlg-body').innerHTML = `
+    <div class="dlg-head" style="background:${p.color};color:${fg}">
+      <p class="kicker">${esc(p.kicker)}</p>
+      <h2 id="dlg-title">${esc(p.title)}</h2>
+      <div class="dlg-cols">
+        <div class="text">${p.text.map(t => `<p>${esc(t).replace(/\[\[([a-z0-9-]+)\|(.+?)\]\]/g, '<a href="#$1">$2</a>')}</p>`).join('')}</div>
+        <div class="role"><span class="label" style="${p.light ? 'background:#fff;color:var(--ink)' : ''}">${p.roleLabel || 'Mon rôle'}</span><div>${p.role.map(r => `<span class="chip">${esc(r)}</span>`).join('')}</div></div>
+      </div>
+    </div>
+    <div class="gallery">${p.g.map(([n, cap, wide]) => n === '#' ? `<h3 class="gsec">${esc(cap)}</h3>` : n === '##' ? `<h4 class="gsub">${esc(cap)}</h4>` : n.ba ? `<figure class="${wide ? 'wide' : ''}"><div class="ba">${img(n.ba[1], p.title + ', après retouche : ' + cap.replace(/\*/g, ''))}<div class="ba-av">${img(n.ba[0], p.title + ', avant retouche : ' + cap.replace(/\*/g, ''))}</div><span class="ba-line"></span><span class="ba-tag l">Avant</span><span class="ba-tag r">Après</span><input type="range" min="0" max="100" value="50" aria-label="Comparer avant et après"></div><figcaption>${esc(cap).replace(/\*(.+?)\*/g, '<em>$1</em>')}</figcaption></figure>` : `<figure class="${wide === 2 ? 'wide mid' : wide ? 'wide' : ''}">${Array.isArray(n) ? `<div class="row">${n.map(x => `<div style="flex:${(DIMS[x][0] / DIMS[x][1]).toFixed(3)} 1 0">${img(x, p.title + ' : ' + cap.replace(/\*/g, ''))}</div>`).join('')}</div>` : img(n, p.title + ' : ' + cap.replace(/\*/g, ''))}<figcaption>${esc(cap).replace(/\*(.+?)\*/g, '<em>$1</em>')}</figcaption></figure>`).join('')}</div>`;
+  dlg.scrollTop = 0;
+}
+function openFromHash(){
+  const id = location.hash.slice(1);
+  const i = P.findIndex(p => p.id === id);
+  if (i >= 0){
+    render(i);
+    if (!dlg.open){ try { dlg.showModal(); } catch(e) { dlg.setAttribute('open',''); } }
+    $('#close').focus();
+  } else if (dlg.open){ dlg.close(); }
+}
+function closeDlg(){
+  const id = current >= 0 ? P[current].id : '';
+  dlg.close();
+  try { history.replaceState(null, '', current >= 0 && P[current].group === 'carnet' ? '#carnet' : '#projets'); } catch(e) {}
+  const card = document.querySelector(`.card[href="#${id}"]`);
+  if (card) card.focus({preventScroll:false});
+}
+$('#close').addEventListener('click', closeDlg);
+dlg.addEventListener('cancel', e => { e.preventDefault(); closeDlg(); });
+dlg.addEventListener('click', e => { if (e.target === dlg) closeDlg(); });
+function step(d){
+  const g = P[current].group || 'projet';
+  const list = P.filter(p => (p.group || 'projet') === g);
+  const k = list.indexOf(P[current]);
+  location.hash = list[(k + d + list.length) % list.length].id;
+}
+$('#prev').addEventListener('click', () => step(-1));
+$('#next').addEventListener('click', () => step(1));
+const legacy = () => { const id = location.hash.slice(1); if (P.some(p => p.id === id)) location.replace('/projets/' + id + '/'); };
+window.addEventListener('hashchange', legacy);
+// Nom sur une ligne en grand écran : la taille s'ajuste si la police réelle est plus large que prévu
+const fitH1 = () => { const h = document.querySelector('.hero h1'); h.style.fontSize = ''; if (getComputedStyle(h).whiteSpace !== 'nowrap') return; const r = h.clientWidth / h.scrollWidth; if (r < 1) h.style.fontSize = (parseFloat(getComputedStyle(h).fontSize) * r * 0.98) + 'px'; };
+window.addEventListener('resize', fitH1); if (document.fonts) document.fonts.ready.then(fitH1); fitH1();
+let baDrag = null;
+const baSet = (b, v) => { v = Math.max(0, Math.min(100, v)); b.style.setProperty('--p', v + '%'); b.querySelector('input').value = Math.round(v); };
+const baMove = e => { const r = baDrag.getBoundingClientRect(); baSet(baDrag, (e.clientX - r.left) / r.width * 100); };
+document.addEventListener('pointerdown', e => { const b = e.target.closest('.ba'); if (!b) return; baDrag = b; baMove(e); });
+document.addEventListener('pointermove', e => { if (baDrag) baMove(e); });
+['pointerup', 'pointercancel'].forEach(t => document.addEventListener(t, () => { if (!baDrag) return; const i = baDrag.querySelector('input'); baDrag = null; setTimeout(() => i.focus({preventScroll: true}), 0); }));
+document.addEventListener('input', e => { const b = e.target.closest('.ba'); if (b) b.style.setProperty('--p', e.target.value + '%'); });
+legacy();
+
+// Copier
+document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+  const old = b.textContent;
+  try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copié'; }
+  catch(e) { b.textContent = 'Sélectionnez le texte'; }
+  setTimeout(() => { b.textContent = old; }, 1800);
+}));
+</script>
+</body>
+</html>
